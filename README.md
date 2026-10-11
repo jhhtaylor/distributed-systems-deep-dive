@@ -9,6 +9,7 @@ Channel: [youtube.com/@jhhtaylor](https://www.youtube.com/@jhhtaylor)
 | 01 | The night RBS forgot everyone's balance (2012) | [ep01-rbs-batch-vs-queue](ep01-rbs-batch-vs-queue) | A sequential batch run halting on one bad job, vs an event-driven queue with a dead-letter queue; plus PACELC's latency vs consistency trade-off |
 | 02 | Why a central bank relocated $10bn of gold (DNB, 2026) | [ep02-dnb-gold-migration](ep02-dnb-gold-migration) | A live migration with two independent paths (lift-and-shift, re-derive at destination) and a total that never changes when one path fails |
 | 03 | Phantom nodes: Monzo's Cassandra outage (2019) | [ep03-monzo-quorum](ep03-monzo-quorum) | A token ring where nodes join without their data, and why quorum reads then return "row not found" |
+| 04 | The race that took down half the internet (AWS us-east-1, 2025) | [ep04-aws-dns-race](ep04-aws-dns-race) | Two DNS Enactors racing a check-then-act, leaving DynamoDB's endpoint with no addresses; fixed with compare-and-swap and a cleanup that never deletes the live plan |
 
 ## Running it
 
