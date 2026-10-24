@@ -10,6 +10,7 @@ Channel: [youtube.com/@jhhtaylor](https://www.youtube.com/@jhhtaylor)
 | 02 | Why a central bank relocated $10bn of gold (DNB, 2026) | [ep02-dnb-gold-migration](ep02-dnb-gold-migration) | A live migration with two independent paths (lift-and-shift, re-derive at destination) and a total that never changes when one path fails |
 | 03 | Phantom nodes: Monzo's Cassandra outage (2019) | [ep03-monzo-quorum](ep03-monzo-quorum) | A token ring where nodes join without their data, and why quorum reads then return "row not found" |
 | 04 | The race that took down half the internet (AWS us-east-1, 2025) | [ep04-aws-dns-race](ep04-aws-dns-race) | Two DNS Enactors racing a check-then-act, leaving DynamoDB's endpoint with no addresses; fixed with compare-and-swap and a cleanup that never deletes the live plan |
+| 05 | Christmas Day, paid twice (Santander UK, 2021) | [ep05-santander-duplicate-payments](ep05-santander-duplicate-payments) | A scheduler that re-runs an unfinished batch and pays wages twice; a "same payee, same amount" check that then blocks next month's wage; and an idempotency key (instruction + due date) claimed before the money moves |
 
 ## Running it
 
