@@ -11,6 +11,7 @@ Channel: [youtube.com/@jhhtaylor](https://www.youtube.com/@jhhtaylor)
 | 03 | Phantom nodes: Monzo's Cassandra outage (2019) | [ep03-monzo-quorum](ep03-monzo-quorum) | A token ring where nodes join without their data, and why quorum reads then return "row not found" |
 | 04 | The race that took down half the internet (AWS us-east-1, 2025) | [ep04-aws-dns-race](ep04-aws-dns-race) | Two DNS Enactors racing a check-then-act, leaving DynamoDB's endpoint with no addresses; fixed with compare-and-swap and a cleanup that never deletes the live plan |
 | 05 | Christmas Day, paid twice (Santander UK, 2021) | [ep05-santander-duplicate-payments](ep05-santander-duplicate-payments) | A scheduler that re-runs an unfinished batch and pays wages twice; a "same payee, same amount" check that then blocks next month's wage; and an idempotency key (instruction + due date) claimed before the money moves |
+| Bonus | Why Microsoft couldn't just turn it back on (Microsoft 365, Nov 2026) | [bonus-microsoft-365-outage](bonus-microsoft-365-outage) | Health checks pulling overloaded servers, restarts swamped by reconnections, and the two limits (a cap on how many servers checks can hold out, a retry budget) that let it recover |
 
 ## Running it
 
